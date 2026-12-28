@@ -1,0 +1,65 @@
+{
+  "name": "zen-fs-pouch-sync",
+  "version": "0.1.0",
+  "description": "Bind a PouchDB to a zen-fs-config data group: the group's filesystem is the remote, universal-sync-v2 does the diffing, this package owns the lifecycle (locks, status, triggers).",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "pouchdb",
+    "zen-fs",
+    "sync",
+    "zen-fs-config",
+    "universal-sync-v2"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "pouchdb-browser": "^9.0.0",
+    "react": ">=18",
+    "universal-sync-v2": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "pouchdb-browser": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "universal-sync-v2": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/pouchdb-browser": "^6.1.5",
+    "@types/react": "^19.2.14",
+    "fake-indexeddb": "^6.2.8",
+    "pouchdb-browser": "^9.0.0",
+    "react": "^19.2.6",
+    "typescript": "~6.0.2",
+    "vitest": "^2.1.9"
+  }
+}
