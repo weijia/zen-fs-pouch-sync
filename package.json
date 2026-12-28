@@ -1,6 +1,6 @@
 {
   "name": "zen-fs-pouch-sync",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Bind a PouchDB to a zen-fs-config data group: the group's filesystem is the remote, universal-sync-v2 does the diffing, this package owns the lifecycle (locks, status, triggers).",
   "type": "module",
   "main": "dist/index.js",
